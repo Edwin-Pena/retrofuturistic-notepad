@@ -6,7 +6,7 @@ This is a personal project in which I want to create a fully functional note-tak
 - [Demo](#demo)
 - [Features](#features)
 - [Screenshots](#screenshots)
-- [Inspiration](#motivation--inspiration)
+- [Inspiration](#inspiration)
 - [Tech stack](#tech-stack)
 
 
